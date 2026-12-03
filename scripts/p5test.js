@@ -19,10 +19,10 @@ function draw() {
 	line(2, 2, 12, 12);
 
 	stroke(255, 0, 0);
-	line(0, 0, width - 1, height);
+	line(0, 0, width - 1, height - 1);
 
 	stroke(0, 255, 0);
-	line(0, height, width - 1, 0);
+	line(0, height - 1, width - 1, 0);
 
 	fill(0, 0, 255);
 	stroke(0, 255, 255);

@@ -1,5 +1,6 @@
 # jSH
-![jSH logo](doc/jSH.png)
+![jSH logo](/doc/Ilu_Logos_Color_jSH400x.png)
+
 ## A Javascript scripting engine for DOS
 [jSH](https://github.com/SuperIlu/jSH) is a script interpreter for DOS based operating systems like MS-DOS, [FreeDOS](http://freedos.org/) or any DOS based Windows (like 95, 98, ME). The focus is on file io and text mode user interfaces.
 

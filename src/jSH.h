@@ -33,8 +33,8 @@ SOFTWARE.
 
 #define SYSINFO ">>> "  //!< logfile line prefix for system messages
 
-#define JSH_VERSION 0.99         //!< version number
-#define JSH_VERSION_STR "V0.99"  //!< version number as string
+#define JSH_VERSION 0.999         //!< version number
+#define JSH_VERSION_STR "V0.999"  //!< version number as string
 
 #define JSBOOT_DIR "JSBOOT/"     //!< directory with boot files.
 #define JSBOOT_ZIP "JSBOOT.ZIP"  //!< filename for ZIP of JSBOOT
@@ -46,7 +46,7 @@ SOFTWARE.
 #define JS_ENOARR(j) js_error(j, "Array expected")                    //!< use always the same message when array expected
 #define JS_EIDX(j, idx) js_error(j, "Index out of bound (%ld)", idx)  //!< use always the same message when array index out of bound
 
-#define SYSTICK_RESOLUTION 1  //!< 1ms resolution
+#define SYSTICK_RESOLUTION 10  //!< 1ms resolution
 
 /***********
 ** macros **

@@ -101,7 +101,9 @@ void init_inifile(js_State *J) {
     DEBUGF("%s\n", __PRETTY_FUNCTION__);
 
     js_newobject(J);
-    { NPROTDEF(J, IniFile, Get, 2); }
+    {
+        NPROTDEF(J, IniFile, Get, 2);
+    }
     CTORDEF(J, new_IniFile, TAG_INIFILE, 1);
 
     DEBUGF("%s DONE\n", __PRETTY_FUNCTION__);

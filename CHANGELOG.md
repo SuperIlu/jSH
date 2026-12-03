@@ -1,3 +1,6 @@
+**V0.999**
+* updated mujs, zlib, zip, mbedTLS and curl
+
 **V0.99**
 * fixed `Screen` object.
 * fixed `CGets()`.

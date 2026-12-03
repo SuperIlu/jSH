@@ -41,12 +41,11 @@ SOFTWARE.
 #include "zipfile.h"
 
 #include "funcs.h"
+#include "util.h"
 #include "jSH.h"
 #include "gccint8.h"
 
 #include "jsi.h"
-#include "jsparse.h"
-#include "jscompile.h"
 
 #define LL_BUFFER_SIZE 2014
 

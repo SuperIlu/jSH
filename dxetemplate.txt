@@ -303,3 +303,6 @@ jsh_file_exists
 
 // math
 exp
+
+// other
+bsearch

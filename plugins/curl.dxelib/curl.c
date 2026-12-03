@@ -365,8 +365,8 @@ static void new_Curl(js_State *J) {
     curl_easy_setopt(c->curl, CURLOPT_SSL_VERIFYPEER, true);                // enable peer verification for ssl
     curl_easy_setopt(c->curl, CURLOPT_HTTPAUTH, CURLAUTH_BASIC);            // only BASIC is supported (for now?)
     curl_easy_setopt(c->curl, CURLOPT_PROXYAUTH, CURLAUTH_BASIC);           // same for proxy
-    curl_easy_setopt(c->curl, CURLOPT_SSLENGINE, "all");
-    curl_easy_setopt(c->curl, CURLOPT_SSLENGINE_DEFAULT, 1L);
+    // curl_easy_setopt(c->curl, CURLOPT_SSLENGINE, "all");
+    // curl_easy_setopt(c->curl, CURLOPT_SSLENGINE_DEFAULT, 1L);
 
 #ifdef DEBUG_ENABLED
     curl_global_trace("all");

@@ -35,7 +35,9 @@ SOFTWARE.
 
 //! push named PDF_xxx value
 #define PDF_PUSH_VALUE(n) \
-    { PROPDEF_N(J, n, #n); }
+    {                        \
+        PROPDEF_N(J, n, #n); \
+    }
 
 #define PDF_GETA(x) ((x >> 24) & 0xFF)
 #define PDF_GETR(x) ((x >> 16) & 0xFF)
